@@ -334,4 +334,12 @@ For issues, suggestions, or collaborations:
 
 ---
 
-**Stay Safe. Stay Aware. Be Empowered.** 🛡️
+**Stay Safe. Stay Aware. Be Empowered.** 
+
+🛡️Screenshorts
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fb70707-d234-44e3-ac96-57b9c1164a39" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2d348e1a-3ce1-433a-9edc-f18192669502" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1ec0200a-1ddb-4e24-8b5b-ec014d56da7c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0ab7e9a2-a87e-4a61-a411-b4aa5791bd4a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/217f7e99-9bd0-4bb4-be04-e13cf66884e4" />
+
