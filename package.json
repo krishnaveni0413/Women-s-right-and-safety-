@@ -1,0 +1,21 @@
+{
+  "name": "womens-safety-app",
+  "version": "1.0.0",
+  "description": "Women Safety & Rights Platform - Emergency SOS, Legal Awareness, Community Support",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd Frontend && npm run dev",
+    "dev:server": "cd Backend && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd Frontend && npm run build",
+    "build:server": "cd Backend && npm run build",
+    "start": "cd Backend && node dist/index.js",
+    "install:all": "npm install && cd Frontend && npm install && cd ../Backend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "devDependencies": {}
+}
